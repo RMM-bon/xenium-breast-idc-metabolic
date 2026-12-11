@@ -1,0 +1,16 @@
+cluster,cell_type,compartment
+0,Luminal epithelial 1,epithelial
+1,Cytotoxic T/NK,immune
+2,Myeloid,immune
+3,Endothelial,endothelial
+4,Fibroblast/CAF,fibroblast
+5,Luminal epithelial 2,epithelial
+6,Basal epithelial,epithelial
+7,Secretory epithelial,epithelial
+8,B cell,immune
+9,Proliferating epithelial,epithelial
+10,Mast cell,immune
+11,Adipocyte,adipocyte
+12,Luminal epithelial 3,epithelial
+13,GABRP+ epithelial,epithelial
+14,Plasma cell,immune

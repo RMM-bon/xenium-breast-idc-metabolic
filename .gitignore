@@ -1,0 +1,8 @@
+/data/
+/out/
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+__pycache__/
